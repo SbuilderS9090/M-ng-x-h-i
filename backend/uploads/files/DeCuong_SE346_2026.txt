@@ -1,0 +1,5 @@
+ĐỀ CƯƠNG ÔN TẬP SE346
+1. React Native & Expo SDK
+2. React Navigation (Stack & Bottom Tabs)
+3. AsyncStorage & RESTful API
+4. Camera QR & Local Notifications

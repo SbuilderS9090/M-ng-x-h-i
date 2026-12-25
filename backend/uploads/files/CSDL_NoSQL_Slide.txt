@@ -1,0 +1,4 @@
+SLIDE BÀI GIẢNG IS201
+- Thiết kế Collection & Reference
+- Mongoose Schema & Populate
+- Indexing & Query Optimization
